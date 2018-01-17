@@ -54,4 +54,3 @@ Please continue to read to next section.
 
 No. Because the the values in file `A.par4_combinations.csv` are randomly generated and will be different every time you run the script `A.parameter_combination_generation.R`. As a team work you do not want something essential is often changing. So, for all the work after `A.*` script should read in the existing `A.par4_combinations.csv` as the input file. The repository includes the script `A.parameter_combination_generation.R` only to demonstrate the quasi-random generator we used and in case we want to change parameter ranges, in that case you will need to re-run the script `A.parameter_combination_generation.R` to get the updated `A.par4_combinations.csv`.  
 
-
