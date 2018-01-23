@@ -5,7 +5,7 @@
 What's in the repository (everything is listed and should be updated for every commit): 
 
 ```text
-As for 01/17/2018 
+As for 01/23/2018 
 
 hector-SA-2par/
 |--- .gitignore
@@ -30,7 +30,7 @@ hector-SA-2par/
 |    |--- workflow.pptx
 |--- input/
 |    |--- selected_output_variables.csv
-|    |--- templateini_rcp85_doeclim.ini
+|    |--- template_hector_rcp85.ini
 |    |--- observations/
 |    |    |--- globaltemps.xlsx
 |    |    |--- Global_Carbon_Budget_2016_v1.0.xlsx
@@ -54,3 +54,9 @@ Please continue to read to next section.
 
 No. Because the the values in file `A.par4_combinations.csv` are randomly generated and will be different every time you run the script `A.parameter_combination_generation.R`. As a team work you do not want something essential is often changing. So, for all the work after `A.*` script should read in the existing `A.par4_combinations.csv` as the input file. The repository includes the script `A.parameter_combination_generation.R` only to demonstrate the quasi-random generator we used and in case we want to change parameter ranges, in that case you will need to re-run the script `A.parameter_combination_generation.R` to get the updated `A.par4_combinations.csv`.  
 
+## Which hector version should I use? 
+
+As for 01/23/2018, the hector branch `rc2.0.0` shoud be used for `hector-SA-2par`. 
+
+## The hector ini file template (01/23/2018)
+ 
