@@ -29,9 +29,3 @@ $ make hector
 # VERY IMPORTANT: run hector from main directory or no output will be generated!
 $ ./source/hector ./input/hector_xx.ini
 ```
-
-## How to change the repository name from hector-SA-2par to hector-SA-4par or hector-SA-*n*par
-
-I don't know. At the time I created the repository we were working with 2 hector parameters hence the name. After I transferred the ownership of the repository to JGCRI account I lost the control of changing repository name although now we are working with 4 parameters. -- LY
-
-  
