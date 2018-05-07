@@ -56,13 +56,13 @@ No. Because the the values in file `A.par4_combinations.csv` are randomly genera
 
 ## Which hector version should I use? 
 
-As for 01/23/2018, the hector branch `rc2.0.0` shoud be used for `hector-SA-2par`. 
+As for 05/07/2018, the hector branch `master` should be used for `hector-SA-2par`. 
 
-## The hector ini file template (01/23/2018)
+## The hector ini file template (05/07/2018)
 
-The template ini file `template_hector_rcp85.ini` is derived from default input file `hector_rcp85.ini` from hector with two changes: 
+The template ini file `template_hector_rcp26.ini` is derived from default input file `hector_rcp26.ini` from hector with two changes: 
 
-(1) the file name has been changed from `hector_rcp85.ini` to `template_hector_rcp85.ini`. 
+(1) the file name has been changed from `hector_rcp26.ini` to `template_hector_rcp26.ini`. 
 
 (2) the `endDate=` has been changed from 2300 to 2100. 
 
